@@ -192,13 +192,13 @@ button {
   cursor: pointer;
   transition: 0.3s;
 }
-button a {
+/* button a {
   color: white;
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
   text-decoration: none;
-}
+} */
 
 button:hover {
   background: rgb(22, 99, 77);
