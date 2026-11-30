@@ -1,0 +1,28 @@
+/*Button Styling*/
+.btn{
+    background-color: #203c2e;
+    color: #ffffff;
+    border: 1px solid #203c2e;
+    padding: 10px 22px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.3s ; 
+}
+/*Button Hover*/
+.btn:hover{
+    background-color: #bd8057;
+    color: #ffffff;
+    border-color: #bd8057;
+}
+/*Primary Button*/
+,btn-success{
+    background-color: #bd8057;
+    border-color: #bd8057;
+}
+/*Dark Button*/
+.btn-dark{
+    background-color: #333333;
+    border-color: #333333;
+}
