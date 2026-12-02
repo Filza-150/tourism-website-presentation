@@ -58,3 +58,36 @@ body{
 .nav-link:hover{
     color:#bd8057;
 }
+.heading{
+    animation: fadeIn 1.2s ease-in;
+}
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.card{
+    transition: transform 0.4s ease, box-shadow 0.4s ease;  
+}
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.card img{
+    transition: transform 0.5s ease;
+}
+.card:hover img{
+    transform: scale(1.05);
+}
+.card .btn{
+    transition:all 0.3s ease;
+}
+.card .btn:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
