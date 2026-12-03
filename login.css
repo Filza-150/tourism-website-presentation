@@ -98,3 +98,23 @@ body {
         font-size: 27px;
     }
 }
+.login-box{
+    animation: loginFade 1.2s ease-in;
+}
+@keyframes loginFade{
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.login-box .btn-success{
+    transition:all 0.3s ease;
+}
+.login-box .btn-success:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
