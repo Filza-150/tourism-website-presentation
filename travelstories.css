@@ -1,55 +1,88 @@
-/*Button Styling*/
-.btn{
-    background-color: #203c2e;
-    color: #ffffff;
-    border: 1px solid #203c2e;
-    padding: 10px 22px;
-    border-radius: 5px;
-    font-size: 15px;
-    font-weight: 500;
-    text-decoration: none;
-    transition: 0.3s ; 
+body{
+    background-color: #f8f6f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
 }
-/*Button Hover*/
-.btn:hover{
-    background-color: #bd8057;
-    color: #ffffff;
-    border-color: #bd8057;
-    transform: translateY(-3px);
-    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+/* Navbar */
+.navbar{
+    background-color: #202c3e;
+    padding: 18px;
 }
-/*Primary Button*/
-.btn-success{
-    background-color: #bd8057;
-    border-color: #bd8057;
+.navbar-brand{
+    color:white;
+    font-size: 25px;
+    font-weight: bold;
 }
-/*Dark Button*/
-.btn-dark{
-    background-color: #333333;
-    border-color: #333333;
+.nav-link{
+    color:white;
+    margin-left: 15px;
 }
+.nav-link:hover{
+    color:#bd8057;
+}
+/* Story Heading */
+.story-heading{
+    background-color:#202c3e;
+    color:white;
+    text-align:center;
+    padding: 65px 20px;
+    animation: fadeIn 1s ease-in;
+}
+.story-heading h1{
+    font-size:42px;
+    font-family: Georgia, serif;
+}
+.story-heading p{
+    font-size: 18px;
+}
+/* Story Cards */
 .card{
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.12);
     transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 .card:hover{
     transform: translateY(-8px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
 }
 .card img{
+    height: 230px;
+    object-fit: cover;
     transition: transform 0.5s ease;
 }
 .card:hover img{
     transform: scale(1.05);
 }
-.story-heading{
-    animation: fadeIn 1.2s ease-in;
+.card-title{
+    color:#202c3e;
+    font-weight:bold;
 }
-@keyframes fadeIn{
-    from{
+.card-text {
+    color: #666;
+}
+
+.card .btn {
+    background-color: #bd8057;
+    color: white;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.card .btn:hover {
+    background-color: #203c2e;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
         opacity: 0;
         transform: translateY(20px);
     }
-    to{
+    to {
         opacity: 1;
         transform: translateY(0);
     }
