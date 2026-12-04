@@ -1,0 +1,436 @@
+
+@media (max-width: 480px) {
+
+  /* Navbar */
+  .navbar {
+    padding: 15px 0;
+  }
+
+  .navbar-brand img {
+    width: 130px;
+  }
+
+  /* Hero Section */
+  .Hero-section {
+    height: 85vh;
+    min-height: 550px;
+    background-attachment: scroll;
+    background-position: center;
+  }
+
+  .transparent-hero-section {
+    width: 100%;
+  }
+
+  .hero-section-content {
+    width: 95%;
+  }
+
+  .hero {
+    padding: 110px 10px 80px;
+  }
+
+  .hero-section-logo {
+    width: 35%;
+  }
+
+  .hero .eyebrow {
+    font-size: 38px;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  /* General Sections */
+  .section {
+    padding: 60px 0;
+  }
+
+  .container {
+    width: calc(100% - 30px);
+  }
+
+  .eyebrow {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+  .section-head {
+    margin-bottom: 30px;
+  }
+
+  /* Adventure Ideas */
+  .idea img {
+    width: 175px;
+    height: 175px;
+  }
+
+  /* Story Section */
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .story-copy h2,
+  .offer h2,
+  .footprints h2 {
+    font-size: 32px;
+  }
+
+  .story-photo img {
+    height: 300px;
+  }
+
+  .blob {
+    width: 130px;
+    height: 130px;
+    left: -10px;
+    top: -15px;
+  }
+
+  /* Products */
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .product-photo {
+    height: 230px;
+  }
+
+  /* Activities */
+  .activity img {
+    height: 250px;
+  }
+
+  .activity figcaption {
+    font-size: 21px;
+  }
+
+  /* Offer Section */
+  .offer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  /* Footprints */
+  .footprints-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    gap: 12px;
+    justify-content: center;
+  }
+
+  .stat {
+    width: 95px;
+    height: 95px;
+  }
+
+  .stat strong {
+    font-size: 28px;
+  }
+
+  .stat span {
+    font-size: 10px;
+  }
+
+  /* Testimonials */
+  .talks-inner {
+    padding: 0 10px;
+  }
+
+  .talks blockquote p {
+    font-size: 21px;
+  }
+
+  /* Footer Logos */
+  .footer-logos {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 25px 10px;
+  }
+
+  .logo-1 img {
+    width: 85%;
+  }
+
+  /* Footer Subscription */
+  .footer-search-section {
+    padding: 65px 15px;
+  }
+
+  .footer-search-section h2 {
+    font-size: 30px !important;
+  }
+
+  .footer-search-section-bar {
+    width: 100%;
+    height: 50px;
+  }
+
+  .footer-search-section-bar input::placeholder {
+    font-size: 14px;
+    padding-left: 8px;
+  }
+
+  .footer-search-icon {
+    width: 50px;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 25px 20px 0;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  .footer h2 {
+    font-size: 21px;
+    margin-bottom: 20px;
+  }
+
+  .footer-about p,
+  .footer-links ul li a,
+  .contact-item p {
+    font-size: 14px;
+    line-height: 24px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 0;
+  }
+
+  .footer-bottom p {
+    font-size: 13px;
+  }
+
+  .bottom-links {
+    gap: 12px;
+  }
+
+  .bottom-links a {
+    font-size: 12px;
+  }
+
+  .back-to-top {
+    right: 10px;
+    bottom: 10px;
+    width: 35px;
+    height: 35px;
+  }
+}
+
+@media (max-width: 991px) {
+
+  /* Navbar */
+  .navbar-collapse {
+    background: rgba(16, 37, 29, 0.97);
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 8px;
+  }
+
+  .navbar-nav {
+    gap: 8px;
+    align-items: flex-start !important;
+  }
+
+  /* Hero Section */
+  .Hero-section {
+    height: 90vh;
+    min-height: 600px;
+    background-attachment: scroll;
+    background-position: center;
+  }
+
+  .transparent-hero-section {
+    width: 95%;
+    height: 100%;
+  }
+
+  .hero-section-content {
+    width: 90%;
+    height: auto;
+  }
+
+  .hero {
+    padding: 100px 10px 120px;
+  }
+
+  .hero-section-logo {
+    width: 25%;
+    height: auto;
+  }
+
+  /* Adventure Ideas */
+  .section {
+    padding: 75px 0;
+  }
+
+  .section-head {
+    margin-bottom: 35px;
+  }
+
+  .idea img {
+    width: 180px;
+    height: 180px;
+  }
+
+  /* Story Section */
+  .story-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .story-photo img {
+    height: 380px;
+  }
+
+  .blob {
+    width: 180px;
+    height: 180px;
+    left: -20px;
+  }
+
+  /* Products */
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  /* Activities */
+  .activity img {
+    height: 280px;
+  }
+
+  /* Offer Section */
+  .offer-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .offer-photo img {
+    height: 350px;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Footprints */
+  .footprints-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .stats {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .stat {
+    width: 125px;
+    height: 125px;
+  }
+
+  /* Footer Logos */
+  .footer-logos {
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 30px 0;
+  }
+
+  .logo-1 {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .logo-1 img {
+    width: 70%;
+    margin: auto;
+  }
+
+  /* Footer Subscription */
+  .footer-search-section {
+    height: auto;
+    padding: 90px 20px;
+  }
+
+  .footer-search-section-bar {
+    width: 75%;
+    height: 60px;
+    margin-top: 25px;
+  }
+
+  .footer-search-section-bar input {
+    flex: 1;
+    min-width: 0;
+  }
+
+  /* Footer Content */
+  .footer {
+    padding: 30px 5% 0;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    padding-bottom: 30px;
+  }
+
+  .footer h1 {
+    margin-bottom: 25px;
+  }
+
+  .footer h2 {
+    margin-bottom: 25px;
+  }
+
+  .footer-about p,
+  .footer-links ul li a,
+  .contact-item p {
+    font-size: 15px;
+    line-height: 25px;
+  }
+
+  .footer-bottom {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .bottom-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}
