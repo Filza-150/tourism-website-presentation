@@ -353,6 +353,8 @@ footer {
   background-image: url(images/footer-bg.jpg);
   width: 100%;
   height: auto;
+  background-repeat: no-repeat;
+  background-color: #10251d;
 }
 
 .footer-logos{

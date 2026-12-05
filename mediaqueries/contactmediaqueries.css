@@ -2,56 +2,8 @@
 
 @media (max-width:480px) {
 
-    /* Hero */
-    .hero-section {
-        height: 400px;
-        background-attachment: scroll;
-    }
+   
 
-    .navbar {
-        padding: 15px;
-    }
-
-    .navbar-brand img {
-        width: 140px;
-    }
-
-    .hero-content {
-        top: 45%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-    }
-
-    .hero-content h1 {
-        font-size: 35px;
-    }
-
-    .breadcrumb-area {
-        font-size: 16px;
-    }
-
-    /* Contact Section */
-    .contact-section {
-        padding: 45px 15px;
-    }
-
-    .section-heading h2 {
-        font-size: 32px;
-    }
-
-    .sub-heading {
-        font-size: 16px;
-    }
-
-    .intro-text {
-        margin-top: 20px;
-    }
-
-    .intro-text p {
-        font-size: 14px;
-        padding-right: 0;
-        line-height: 1.8;
-    }
 
     /* Information */
     .information-section {
