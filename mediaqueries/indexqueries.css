@@ -1,0 +1,71 @@
+@media (max-width: 576px) {
+
+    .container {
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    .left-section {
+        display: none;
+    }
+
+    .right-section {
+        width: 100%;
+        min-height: 100vh;
+        padding: 30px 20px;
+    }
+
+    .signup-box {
+        width: 100%;
+        max-width: 430px;
+    }
+
+    .mobile-logo {
+        display: block;
+        margin-bottom: 30px;
+    }
+
+    .mobile-logo h2 {
+        color: #173c2e;
+        font-size: 25px;
+    }
+
+    .heading h1 {
+        font-size: 28px;
+    }
+
+    .heading {
+        margin-bottom: 25px;
+    }
+
+    .input-group {
+        margin-bottom: 15px;
+    }
+
+    .login-link {
+        margin-top: 20px;
+    }
+
+}
+/* TABLET RESPONSIVE */
+@media (max-width: 991px) {
+
+    .left-section {
+        width: 42%;
+        padding: 30px;
+    }
+
+    .right-section {
+        width: 58%;
+        padding: 30px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .heading h1 {
+        font-size: 28px;
+    }
+
+}
